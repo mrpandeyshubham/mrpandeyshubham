@@ -1,11 +1,11 @@
 {
   "username": "mrpandeyshubham",
-  "total_contributions": 308,
+  "total_contributions": 309,
   "current_streak": 11,
   "longest_streak": 17,
   "active_days": 126,
-  "last_30_active": 27,
-  "total_days_tracked": 367,
+  "last_30_active": 26,
+  "total_days_tracked": 368,
   "days": [
     {
       "date": "2025-11-30",
@@ -1839,9 +1839,14 @@
     },
     {
       "date": "2026-12-01",
-      "level": 1,
-      "count": 1
+      "level": 2,
+      "count": 2
+    },
+    {
+      "date": "2026-12-02",
+      "level": 0,
+      "count": 0
     }
   ],
-  "updated_at": "2026-12-01T22:36:29Z"
+  "updated_at": "2026-12-02T21:37:00Z"
 }
