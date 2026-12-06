@@ -2,7 +2,7 @@
   "leetcode": {
     "rating": 1753,
     "max_rating": 1781,
-    "solved": 301,
+    "solved": 302,
     "contests": 25
   },
   "codechef": {
@@ -40,5 +40,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-06T01:40:52Z"
+  "updated_at": "2026-12-06T22:47:01Z"
 }
