@@ -1,47 +1,12 @@
 {
   "username": "mrpandeyshubham",
-  "total_contributions": 400,
+  "total_contributions": 401,
   "current_streak": 23,
   "longest_streak": 23,
   "active_days": 150,
-  "last_30_active": 29,
-  "total_days_tracked": 371,
+  "last_30_active": 28,
+  "total_days_tracked": 365,
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "level": 0,
@@ -1860,8 +1825,13 @@
     {
       "date": "2026-12-26",
       "level": 3,
-      "count": 5
+      "count": 6
+    },
+    {
+      "date": "2026-12-27",
+      "level": 0,
+      "count": 0
     }
   ],
-  "updated_at": "2026-12-26T23:39:31Z"
+  "updated_at": "2026-12-27T05:41:44Z"
 }
