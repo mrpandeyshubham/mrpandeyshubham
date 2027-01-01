@@ -2,7 +2,7 @@
   "leetcode": {
     "rating": 1753,
     "max_rating": 1781,
-    "solved": 325,
+    "solved": 327,
     "contests": 25
   },
   "codechef": {
@@ -16,23 +16,23 @@
     "languages": [
       {
         "name": "Python",
-        "pct": 47.9
+        "pct": 44.4
       },
       {
         "name": "JavaScript",
-        "pct": 32.1
-      },
-      {
-        "name": "TypeScript",
-        "pct": 9.1
+        "pct": 30.6
       },
       {
         "name": "HTML",
-        "pct": 4.8
+        "pct": 12.2
+      },
+      {
+        "name": "TypeScript",
+        "pct": 8.4
       },
       {
         "name": "CSS",
-        "pct": 3.7
+        "pct": 2.1
       },
       {
         "name": "Jupyter Notebook",
@@ -40,5 +40,5 @@
       }
     ]
   },
-  "updated_at": "2027-01-01T01:23:44Z"
+  "updated_at": "2027-01-01T22:14:44Z"
 }
